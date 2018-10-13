@@ -1,1 +1,1 @@
-Welcome to the step-by-step-calculator (wiki)[https://github.com/danielriodejaneiro/step-by-step-calculator.wiki.git]!
+Welcome to the step-by-step-calculator [wiki](https://github.com/danielriodejaneiro/step-by-step-calculator.wiki.git)!
